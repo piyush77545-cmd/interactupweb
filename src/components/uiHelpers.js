@@ -1,0 +1,85 @@
+import {
+  Award,
+  BarChart3,
+  Boxes,
+  BrainCircuit,
+  Briefcase,
+  Building2,
+  ClipboardCheck,
+  Compass,
+  Cpu,
+  Drama,
+  Eye,
+  FlaskConical,
+  Globe2,
+  GraduationCap,
+  Handshake,
+  HeartHandshake,
+  Instagram,
+  Leaf,
+  LineChart,
+  Linkedin,
+  Megaphone,
+  MessageCircle,
+  Mic,
+  Mic2,
+  Plane,
+  Radio,
+  Rocket,
+  Scale,
+  ScanBarcode,
+  Sparkles,
+  TrendingUp,
+  Trophy,
+  Users,
+} from 'lucide-react'
+
+const ICONS = {
+  Award,
+  BarChart3,
+  Boxes,
+  BrainCircuit,
+  Briefcase,
+  Building2,
+  ClipboardCheck,
+  Compass,
+  Cpu,
+  Drama,
+  Eye,
+  FlaskConical,
+  Globe2,
+  GraduationCap,
+  Handshake,
+  HeartHandshake,
+  Instagram,
+  Leaf,
+  LineChart,
+  Linkedin,
+  Megaphone,
+  MessageCircle,
+  Mic,
+  Mic2,
+  Plane,
+  Radio,
+  Rocket,
+  Scale,
+  ScanBarcode,
+  Sparkles,
+  TrendingUp,
+  Trophy,
+  Users,
+}
+
+export function getIcon(name) {
+  return ICONS[name] || Sparkles
+}
+
+/* Warm-neutral editorial badge styles driven 100% by active theme CSS tokens */
+export const EDITORIAL_BADGES = {
+  champagne:
+    'border-[var(--accent-border)] bg-[var(--accent-soft)] text-[var(--accent-text)]',
+  sage:
+    'border-[var(--sage-border)] bg-[var(--sage-soft)] text-[var(--sage-text)]',
+  neutral:
+    'border-[var(--border)] bg-[var(--glass-well-bg)] text-[var(--text-secondary)]',
+}
